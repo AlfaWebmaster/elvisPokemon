@@ -1,0 +1,33 @@
+body{
+    background-color:cadetblue;
+}
+
+
+img{
+    width: 300px;
+}
+
+label{
+    color: rgb(247, 194, 3);
+}
+
+#selPok{
+    color: brown;
+}
+
+#consultPokemon {
+    background-color: #ffcb05; /* color amarillo Pokémon */
+    color: #2a75bb; /* azul oscuro para el texto */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#consultPokemon:hover {
+    background-color: #f5b700; /* un amarillo más oscuro al pasar el mouse */
+}
+
