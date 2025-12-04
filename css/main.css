@@ -1,21 +1,40 @@
 body{
     background-color:cadetblue;
+    padding: 50px;
+    margin: 50px;
+    
 }
 
+.contPokemon{
+    border: 2px yellow;
+    width: 600px;
+    padding: 20px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+    border: yellow solid;
+}
 
 img{
     width: 300px;
+   
 }
 
 label{
     color: rgb(247, 194, 3);
+    font-size: larger;
+
 }
 
 #selPok{
     color: brown;
 }
 
-#consultPokemon {
+.btnPokemon {
+    
     background-color: #ffcb05; /* color amarillo Pokémon */
     color: #2a75bb; /* azul oscuro para el texto */
     padding: 10px 20px;
@@ -25,9 +44,62 @@ label{
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.3s ease;
+    margin: 5px;
+    
 }
 
-#consultPokemon:hover {
+.btnPokemon:hover {
     background-color: #f5b700; /* un amarillo más oscuro al pasar el mouse */
+}
+
+/*Estilo para buscar pokeon por nombre*/
+
+
+
+#pokeName{
+    color: green;
+    text-align: center;
+    font-size: 28px;
+    color: #ffcb05;
+    text-shadow: 2px 2px 0 #2a75bb;
+    margin-bottom: 10px;
+}
+
+.pokeTabla {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.pokeTabla th, .pokeTabla td {
+    border: 1px solid #2a75bb;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.pokeTabla th {
+    background-color: #ffcb05;
+    color: #2a75bb;
+}
+
+.pokeTabla td {
+    background-color: #f5f5f5;
+}
+
+#buscarNombre {
+    max-height: 0;           /* altura inicial 0 */
+    overflow: hidden;        /* oculta contenido que sobresalga */
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+}
+
+#buscarNombre.visible {
+    max-height: 100px;       /* suficiente para mostrar el input */
+    opacity: 1;
+}
+
+#sugerencias div:hover {
+    background-color: #ffcb05;
+    color: #2a75bb;
 }
 

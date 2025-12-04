@@ -21,11 +21,21 @@
             <!--Aquí rellenaré los nombres de los pokemones desde la API-->
         </select>
 
-        <button id="consultPokemon">Ver detalles</button>
+        <div id="buscarNombre" >
+            <input type="text" id="inputNombre" placeholder="...nombre de pokemon...">
+            <span id="busquedaEstado" style="font-size:14px; color:#555;"></span>
+           
+        </div>
 
+
+        <button class="btnPokemon" id="consultPokemon">Ver detalles</button>
+        <button class="btnPokemon" id="consulXNombre">Buscar por nombre</button>
+        
+            
         <div id="infoPokemon"></div>
-
     </div>
+    
+    
     <script src="./js/main.js"></script>
 </body>
 </html>
